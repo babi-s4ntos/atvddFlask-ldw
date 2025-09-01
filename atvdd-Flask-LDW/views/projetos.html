@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container my-5">
+ 
+  <div class="card shadow-sm">
+    <div class="card-header text-white" style="background-color: #6f42c1;">
+      <h3 class="mb-0">Tarefa em destaque</h3>
+    </div>
+    <div class="card-body">
+      <form>
+        <div class="mb-3">
+          <label for="tarefa" class="form-label text-dark">Tarefa</label>
+          <input type="text" class="form-control text-dark" id="tarefa" placeholder="Digite a tarefa" value="{{tarefa}}">
+        </div>
+        <div class="mb-3">
+          <label for="data" class="form-label text-dark">Data de entrega</label>
+          <input type="date" class="form-control text-dark" id="data" value="{{data}}">
+        </div>
+        <div class="mb-3">
+          <label for="categoria" class="form-label text-dark">Categoria</label>
+          <input type="text" class="form-control text-dark" id="categoria" placeholder="Digite a categoria" value="{{category}}">
+        </div>
+        <button type="submit" style="background-color: #6f42c1; color: #fff;" class="btn">Salvar</button>
+      </form>
+    </div>
+  </div>
+
+  <hr class="my-4">
+</div>
+
+<h4 class="mb-4 text-white text-center">Conheça meus Serviços:</h4>
+
+<div class="container">
+    {% for key, value in console.items() %}
+    <details class="card mb-3 shadow-sm border-0">
+        <summary class="card-header p-3 text-white" style="cursor: pointer; background-color: #6f42c1;">
+            {{ key }}
+        </summary>
+        <div class="card-body text-dark">
+            {{ value }}
+        </div>
+    </details>
+    {% endfor %}
+</div>
+
+
+
+{% endblock content %}

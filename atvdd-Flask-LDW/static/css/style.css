@@ -1,0 +1,29 @@
+*{
+    color: #fff;
+    margin: 5px;
+}
+ @font-face {
+      font-family: 'Brownist';
+      src: url('fonts/Brownist.ttf') format('truetype'); 
+      font-weight: normal;
+      font-style: normal;
+    }
+
+.navbar-custom {
+      background-color: #000228 !important;
+            font-family: 'Brownist', sans-serif; 
+
+    }
+    .navbar-custom .nav-link,
+    .navbar-custom .navbar-brand {
+      color: #fff !important;
+        letter-spacing: 2px; 
+
+    }
+    .navbar-custom .nav-link:hover {
+      color: #ccc !important;
+    }
+
+    
+
+    
